@@ -13,7 +13,7 @@
   "dependencies": {
     "@tanstack/react-table": "^9.1.2",
     "lucide-react": "^1.33.0",
-    "plist": "^5.0.0",
+    "plist": "^5.0.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
